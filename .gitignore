@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+.zcode-site/
+.zcode-site.json
+*.duckdb
+*.duckdb.wal
+*.sqlite3*
+.env
+.DS_Store

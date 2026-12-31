@@ -1,0 +1,16 @@
+doc_id,filename,waybill_id,doc_type,supplier_name,diesel_zar,tolls_zar,subcontractor_zar,standing_time_zar,confidence_score,human_verified
+INV_LINEHAUL_A_1041_WB-10231,INV_LINEHAUL_A_1041_WB-10231.pdf,WB-10231,Subcontractor_Invoice,Linehaul_Subcontractor_A,0.0,0.0,29800.0,2400.0,0.999,True
+INV_LINEHAUL_A_1042_WB-10067,INV_LINEHAUL_A_1042_WB-10067.pdf,WB-10067,Subcontractor_Invoice,Linehaul_Subcontractor_A,0.0,0.0,24750.0,0.0,0.999,True
+INV_LINEHAUL_A_1043_WB-10250,INV_LINEHAUL_A_1043_WB-10250.pdf,WB-10250,Subcontractor_Invoice,Linehaul_Subcontractor_A,0.0,0.0,15320.0,950.0,0.999,True
+INV_LINEHAUL_B_1044_WB-10112,INV_LINEHAUL_B_1044_WB-10112.pdf,WB-10112,Subcontractor_Invoice,Linehaul_Subcontractor_B,0.0,0.0,11450.0,0.0,0.999,True
+INV_LINEHAUL_B_1045_WB-10218,INV_LINEHAUL_B_1045_WB-10218.pdf,WB-10218,Subcontractor_Invoice,Linehaul_Subcontractor_B,0.0,0.0,14880.0,0.0,0.999,True
+INV_LINEHAUL_C_1046_WB-10043,INV_LINEHAUL_C_1046_WB-10043.pdf,WB-10043,Subcontractor_Invoice,Linehaul_Subcontractor_C,0.0,0.0,11200.0,800.0,0.999,True
+INV_LINEHAUL_C_1047_WB-10205,INV_LINEHAUL_C_1047_WB-10205.pdf,WB-10205,Subcontractor_Invoice,Linehaul_Subcontractor_C,0.0,0.0,15640.0,0.0,0.999,True
+POD_WB-10067_JHB-CPT,POD_WB-10067_JHB-CPT.pdf,WB-10067,POD_Scan,Linehaul_Subcontractor_A,0.0,0.0,0.0,0.0,0.999,True
+POD_WB-10112_JHB-Nelspruit,POD_WB-10112_JHB-Nelspruit.pdf,WB-10112,POD_Scan,Linehaul_Subcontractor_B,0.0,0.0,0.0,0.0,0.999,True
+POD_WB-10188_JHB-DBN,POD_WB-10188_JHB-DBN.pdf,WB-10188,POD_Scan,Own_Fleet,0.0,0.0,0.0,0.0,0.999,True
+POD_WB-10205_JHB-DBN,POD_WB-10205_JHB-DBN.pdf,WB-10205,POD_Scan,Linehaul_Subcontractor_C,0.0,0.0,0.0,0.0,0.999,True
+POD_WB-10231_JHB-CPT,POD_WB-10231_JHB-CPT.pdf,WB-10231,POD_Scan,Linehaul_Subcontractor_A,0.0,0.0,0.0,0.0,0.999,True
+POD_WB-10250_JHB-DBN,POD_WB-10250_JHB-DBN.pdf,WB-10250,POD_Scan,Linehaul_Subcontractor_A,0.0,0.0,0.0,0.0,0.999,True
+SCAN_ENGEN_DIESEL_WB-10133,SCAN_ENGEN_DIESEL_WB-10133.pdf,WB-10133,Diesel_Toll_Slip,Engen,6120.0,890.0,0.0,0.0,0.781,False
+SCAN_ENGEN_DIESEL_WB-10188,SCAN_ENGEN_DIESEL_WB-10188.pdf,WB-10188,Diesel_Toll_Slip,Engen,8450.0,1230.0,0.0,0.0,0.781,False

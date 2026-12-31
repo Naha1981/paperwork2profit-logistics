@@ -1,0 +1,13 @@
+services:
+  paperwork2profit:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - app-data:/srv/data        # sqlite + duckdb + uploads
+      - model-cache:/models       # docling models (downloaded on first run)
+    environment:
+      - P2P_SECRET_CHANGE_ME=yes  # set a real secret in production
+volumes:
+  app-data:
+  model-cache:
