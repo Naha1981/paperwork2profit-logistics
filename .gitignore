@@ -1,0 +1,6 @@
+# rendered media (large, reproducible with tools/video/render.py)
+out/
+media/preview/
+media/audio/
+__pycache__/
+media/check/
